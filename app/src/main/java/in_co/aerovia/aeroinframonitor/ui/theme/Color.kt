@@ -1,4 +1,4 @@
-package `in`.co.aerovia.aeroinframonitor.ui.theme
+package in_co.aerovia.aeroinframonitor.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

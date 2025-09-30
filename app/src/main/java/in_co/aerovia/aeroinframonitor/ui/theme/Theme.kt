@@ -1,6 +1,5 @@
-package `in`.co.aerovia.aeroinframonitor.ui.theme
+package in_co.aerovia.aeroinframonitor.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
